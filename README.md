@@ -2,7 +2,7 @@
 
 **Write what you are going through and get matched to circles of people who have lived it, plus the programmes, professionals and practical help that fit your situation. Free for members.**
 
-[Live site](https://supportmeet.com) · [Three minute film](https://youtu.be/8pd7v1iVij8) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://supportmeet.com) · [Three minute film](https://youtu.be/8pd7v1iVij8) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![SupportMeet home page](screenshots/desktop.png)
 
